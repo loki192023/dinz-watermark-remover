@@ -1,0 +1,1 @@
+# dinz-watermark-remover
